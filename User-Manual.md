@@ -15,4 +15,8 @@ Optionally click the right toggle to enable the second layer of image and use th
 
 The _refresh rate_ and _resolution_ menus are at the right bottom.
 
-Additionaly in the m4l device you can select synchronous refresh rates, like 4n (quarter note), 16n (sixteenth note), 4.0.0 (4 bars). 
+Additionaly in the m4l device you can select synchronous refresh rates, like 4n (quarter note), 16n (sixteenth note), 4.0.0 (4 bars).
+
+As a limitation of m4l objects the menus for choosing images doesn't contain the file names. Instead of they show names like 'img 01'. So the filename is shown below the preview area.
+
+It is possible to control m4l.vjlxnr with Ableton Push and to use automation.
