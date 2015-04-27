@@ -8,6 +8,7 @@ Optionally click the right toggle to enable the second layer of image and use th
 5. _scale_ is how far the image will be zoomed into, _sense_ is the amount of movement and _smooth_ sets how fast the image moves to the next position.
 6. In the top left menu choose the refresh rate.
 7. Use the _thrsh_ slider to set a threshold of audio level the signal is grabbed, signaled by the button below. This can be used alone (setting refresh rate to '0') or in combination.
+8. Press 'ESC' to put the window to fullscreen mode.
 
 # Max4Live Audio FX Plugin
 
@@ -20,3 +21,5 @@ Additionaly in the m4l device you can select synchronous refresh rates, like 4n 
 As a limitation of m4l objects the menus for choosing images doesn't contain the file names. Instead of they show names like 'img 01'. So the filename is shown below the preview area.
 
 It is possible to control m4l.vjlxnr with Ableton Push and to use automation.
+
+Maybe after closing the device or live you will be asked to save a file called _vjlxnr.folderpath.json_ - please save it in your Live project folder. (I hope this issue will be fixed in a future release …).
