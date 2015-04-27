@@ -2,6 +2,8 @@
 
 … (one more) simple VJing tool made with Max/Jitter/Max4Live …
 
+![m4l.vjlxnr screenshot](https://knotiz.columba.uberspace.de/redmine/attachments/9)
+
 ## What it does …
 
 It moves and zooms an image according to the audio level which is grabbed at periodic intervals or by a given threshold. Optional a second image layer can be switched on, which moves independently from the other image. The resulting image is calculated by multiplicating the pixel values.
@@ -17,4 +19,5 @@ The project contains a standalone Max/Jitter Version (in the _patchers_ folder t
 * Stream in sound.
 * Play with the knobs.
 * Enjoy that psychedelic shit …
+* … or read the [user manual](https://github.com/AliTe/vjlxnr/wiki/User-Manual) …
 
