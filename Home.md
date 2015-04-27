@@ -10,6 +10,8 @@ It moves and zooms an image according to the audio level which is grabbed at per
 
 The project contains a standalone Max/Jitter Version (in the _patchers_ folder the file called _vjlxnr.maxpat_) and a Max4Live Audio FX Device to plug into a track of Ableton Live (look for the file _m4l.vjlxnr.amxd_ in the _patchers_ folder).
 
+Additionally the folder _media_ contains a collection of images - feel free to use …
+
 ## How it works …
 
 * Select a resolution for the target window containing the video FX.
