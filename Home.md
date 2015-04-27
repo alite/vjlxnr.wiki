@@ -2,8 +2,6 @@
 
 … (one more) simple VJing tool made with Max/Jitter/Max4Live …
 
-![m4l.vjlxnr screenshot](https://knotiz.columba.uberspace.de/redmine/attachments/download/9/m4l.vjlxnr-release-0.1.jpg)
-
 ## What it does …
 
 It moves and zooms an image according to the audio level which is grabbed at periodic intervals or by a given threshold. Optional a second image layer can be switched on, which moves independently from the other image. The resulting image is calculated by multiplicating the pixel values.
