@@ -2,7 +2,7 @@
 
 … (one more) simple VJing tool made with Max/Jitter/Max4Live …
 
-![m4l.vjlxnr screenshot](https://knotiz.columba.uberspace.de/redmine/attachments/9)
+![m4l.vjlxnr screenshot](https://knotiz.columba.uberspace.de/redmine/attachments/download/9/m4l.vjlxnr-release-0.1.jpg)
 
 ## What it does …
 
@@ -20,4 +20,3 @@ The project contains a standalone Max/Jitter Version (in the _patchers_ folder t
 * Play with the knobs.
 * Enjoy that psychedelic shit …
 * … or read the [user manual](https://github.com/AliTe/vjlxnr/wiki/User-Manual) …
-
