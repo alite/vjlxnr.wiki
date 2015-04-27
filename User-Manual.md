@@ -1,5 +1,7 @@
 # Max/Jitter Standalone Device
 
+_(Use 'vjlxnr.maxpat' in the patchers folder)_
+
 1. In the menu on the top right choose the resolution the display window will use (when put to fullscreen mode). Attention! If you change this setting, alle images have to be reloaded!
 2. Drop a folder containing up to 32 images onto the dropfile zone on the top right. The images will be loaded, scaled, cut and cached for further use (the images on your hard disk will not be touched!).
 3. In the preview areas you now should see the first images loaded. Click the left toggle above the preview area to enable the video fx, choose another image via the menu.
@@ -11,6 +13,8 @@ Optionally click the right toggle to enable the second layer of image and use th
 8. Press 'ESC' to put the window to fullscreen mode.
 
 # Max4Live Audio FX Plugin
+
+_(Use 'm4l.vjlxnr.amxd' in the patchers folder)_
 
 … works similar to the standalone device.
 
